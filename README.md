@@ -1,5 +1,4 @@
 # NEXORA
-# NEXORA
 ### Where Potential Meets Opportunity
 
 ## About the Project
